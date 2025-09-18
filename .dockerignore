@@ -1,0 +1,28 @@
+# Reduce Docker build context for backend image builds from the course folder
+
+# VCS / editors
+.git
+.vscode
+.DS_Store
+
+# Frontend and node artifacts (not needed for backend image)
+frontend/
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Python virtualenv and caches
+backend/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+
+# Large docs, PDFs (not needed in image)
+*.pdf
+
+# Allowlist required files for the backend image
+!backend/app/**
+!backend/requirements.txt
+!backend/Dockerfile
+!module-*.md
+
